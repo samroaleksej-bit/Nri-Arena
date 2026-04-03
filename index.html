@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Планарные энкаунтеры — карточки для D&D 5e на тему планов огня, земли, воздуха, воды и тьмы">
+<meta property="og:title" content="Карточки Судьбы — Планарные Энкаунтеры">
+<meta property="og:description" content="Пять планарных энкаунтеров для D&D 5e: Живое Пламя, Сердце Горы, Голос Шторма, Прилив Забвения, Раскол Теней">
+<meta property="og:image" content="assets/img/shadow.png">
+<title>Карточки Судьбы — Планарные Энкаунтеры</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <p class="header-rune">Планарные Энкаунтеры</p>
+    <h1>Карточки Судьбы</h1>
+    <p class="header-sub">Силы иных миров, пронзающие поле боя</p>
+  </div>
+</header>
+
+<main>
+  <div class="cards-grid">
+
+    <!-- ЖИВОЕ ПЛАМЯ -->
+    <article class="enc-card" data-plane="fire">
+      <div class="gem gem-tl fire-gem"></div><div class="gem gem-tr fire-gem"></div>
+      <div class="gem gem-bl fire-gem"></div><div class="gem gem-br fire-gem"></div>
+      <div class="card-art">
+        <img src="assets/img/fire.png" alt="План Огня — Живое Пламя" loading="lazy">
+        <div class="card-art-overlay"></div>
+        <span class="plane-badge badge-fire">План Огня</span>
+      </div>
+      <div class="card-body">
+        <h2 class="card-title">«Живое Пламя»</h2>
+        <p class="card-type">Временный энкаунтер</p>
+        <p class="card-flavor">При появлении сжигает всю арену.</p>
+        <div class="divider-ornament">&#8212; &#10022; &#8212;</div>
+        <div class="rule-block">
+          <p class="rule-label">В начале хода</p>
+          <p class="rule-text">Спасбросок <strong>Ловкости СЛ 13.</strong></p>
+        </div>
+        <div class="outcome"><span class="outcome-tag tag-success">Успех</span><span class="rule-text">Струи огня обходят тебя, движение не замедляется.</span></div>
+        <div class="outcome"><span class="outcome-tag tag-fail">Провал</span><span class="rule-text">1d6 урона огнём; скорость −5 фт. до конца раунда.</span></div>
+        <div class="terrain-section fire-accent">
+          <p class="terrain-label">Изменение местности</p>
+          <p class="terrain-text">Часть арены покрывается огнём — труднопроходимая местность.</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- СЕРДЦЕ ГОРЫ -->
+    <article class="enc-card" data-plane="earth">
+      <div class="gem gem-tl earth-gem"></div><div class="gem gem-tr earth-gem"></div>
+      <div class="gem gem-bl earth-gem"></div><div class="gem gem-br earth-gem"></div>
+      <div class="card-art">
+        <img src="assets/img/earth.png" alt="План Земли — Сердце Горы" loading="lazy">
+        <div class="card-art-overlay"></div>
+        <span class="plane-badge badge-earth">План Земли</span>
+      </div>
+      <div class="card-body">
+        <h2 class="card-title">«Сердце Горы»</h2>
+        <p class="card-type">Временный энкаунтер</p>
+        <p class="card-flavor">При появлении поднимает часть арены, создавая горные поверхности.</p>
+        <div class="divider-ornament">&#8212; &#10022; &#8212;</div>
+        <div class="rule-block">
+          <p class="rule-label">Если существо не двигалось в свой ход</p>
+          <p class="rule-text">Земля принимает неподвижного. Спасбросок <strong>Силы СЛ 13</strong> в начале следующего хода.</p>
+        </div>
+        <div class="outcome"><span class="outcome-tag tag-success">Успех</span><span class="rule-text">Корни лопаются; +2 к урону до конца хода — сила земли течёт через тебя.</span></div>
+        <div class="outcome"><span class="outcome-tag tag-fail">Провал</span><span class="rule-text">Скорость 0 до конца хода, броски атаки с помехой.</span></div>
+        <div class="terrain-section earth-accent">
+          <p class="terrain-label">Изменение местности</p>
+          <p class="terrain-text">Каменные выступы и горные платформы появляются в случайных зонах — новые укрытия и препятствия.</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- ГОЛОС ШТОРМА -->
+    <article class="enc-card" data-plane="air">
+      <div class="gem gem-tl air-gem"></div><div class="gem gem-tr air-gem"></div>
+      <div class="gem gem-bl air-gem"></div><div class="gem gem-br air-gem"></div>
+      <div class="card-art">
+        <img src="assets/img/air.png" alt="План Воздуха — Голос Шторма" loading="lazy">
+        <div class="card-art-overlay"></div>
+        <span class="plane-badge badge-air">План Воздуха</span>
+      </div>
+      <div class="card-body">
+        <h2 class="card-title">«Голос Шторма»</h2>
+        <p class="card-type">Постоянный энкаунтер</p>
+        <p class="card-flavor">Шторм усиливает или искажает магию.</p>
+        <div class="divider-ornament">&#8212; &#10022; &#8212;</div>
+        <div class="rule-block">
+          <p class="rule-label">При вербальном заклинании</p>
+          <p class="rule-text">Спасбросок <strong>Заклинательной хар-ки СЛ 14.</strong></p>
+        </div>
+        <div class="outcome"><span class="outcome-tag tag-success">Успех</span><span class="rule-text">Заклинание усилено — урон +1d6 или исцеление +1d4.</span></div>
+        <div class="outcome"><span class="outcome-tag tag-fail">Провал</span><span class="rule-text">Заклинание сорвано громом: оглушён до конца следующего хода, слот потрачен.</span></div>
+      </div>
+    </article>
+
+    <!-- ПРИЛИВ ЗАБВЕНИЯ -->
+    <article class="enc-card" data-plane="water">
+      <div class="gem gem-tl water-gem"></div><div class="gem gem-tr water-gem"></div>
+      <div class="gem gem-bl water-gem"></div><div class="gem gem-br water-gem"></div>
+      <div class="card-art">
+        <img src="assets/img/water.png" alt="План Воды — Прилив Забвения" loading="lazy">
+        <div class="card-art-overlay"></div>
+        <span class="plane-badge badge-water">План Воды</span>
+      </div>
+      <div class="card-body">
+        <h2 class="card-title">«Прилив Забвения»</h2>
+        <p class="card-type">Временный энкаунтер</p>
+        <p class="card-flavor">Затапливает всю арену водой, кроме крыш, на 1 раунд.</p>
+        <div class="divider-ornament">&#8212; &#10022; &#8212;</div>
+        <div class="rule-block">
+          <p class="rule-label">В начале раунда</p>
+          <p class="rule-text">Спасбросок <strong>Телосложения СЛ 13.</strong></p>
+        </div>
+        <div class="outcome"><span class="outcome-tag tag-success">Успех</span><span class="rule-text">Используешь потоки верно — перемещаешься без штрафов на полную скорость.</span></div>
+        <div class="outcome"><span class="outcome-tag tag-fail">Провал</span><span class="rule-text">Захвачен потоком воды и унесён.</span></div>
+        <div class="terrain-section water-accent">
+          <p class="terrain-label">Изменение местности</p>
+          <p class="terrain-text">Вода омывает и приносит умиротворение. В начале следующего раунда арена возвращается к изначальному виду.</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- РАСКОЛ ТЕНЕЙ -->
+    <article class="enc-card card-epic card-epic-wrap" data-plane="shadow">
+      <div class="gem gem-tl shadow-gem"></div><div class="gem gem-tr shadow-gem"></div>
+      <div class="gem gem-bl shadow-gem"></div><div class="gem gem-br shadow-gem"></div>
+      <div class="card-art card-art-epic">
+        <img src="assets/img/shadow.png" alt="План Тьмы — Раскол Теней" loading="lazy">
+        <div class="card-art-overlay"></div>
+        <span class="plane-badge badge-shadow">&#9670; Эпический · План Тьмы &#9670;</span>
+      </div>
+      <div class="card-body">
+        <h2 class="card-title card-title-epic">«Раскол Теней»</h2>
+        <p class="card-type">Эпический энкаунтер · ≤1 на поле</p>
+        <p class="card-flavor">Пространство раскалывается. Каждое существо на арене видит своего теневого двойника.</p>
+        <div class="divider-ornament">&#8212; &#10022; &#8212;</div>
+        <div class="epic-grid">
+          <div>
+            <div class="rule-block">
+              <p class="rule-label">Немедленно</p>
+              <p class="rule-text">Спасбросок <strong>Харизмы СЛ 16.</strong></p>
+            </div>
+            <div class="outcome"><span class="outcome-tag tag-success">Успех</span><span class="rule-text">Двойник подчиняется — бонусная атака 1d8 + мод. Хар (некрот.) один раз в течение 3 раундов.</span></div>
+            <div class="outcome"><span class="outcome-tag tag-fail">Провал</span><span class="rule-text">Двойник атакует: 2d10 некрот., максимум хп снижается на ту же величину до конца энкаунтера.</span></div>
+          </div>
+          <div>
+            <div class="rule-block">
+              <p class="rule-label">В начале каждого следующего раунда</p>
+              <p class="rule-text"><strong>Развей двойника</strong> (бесплатно) — или <strong>удержи</strong> — повторный Хар СЛ 16; при провале двойник переходит на сторону врага и действует самостоятельно.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <span>Да пребудут с вами силы планов</span>
+    <span class="footer-ornament">&#10022;</span>
+    <span>Удачи в бою</span>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
